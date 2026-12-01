@@ -14,7 +14,7 @@ export function ContactPage() {
   return (
     <section className="contact-page section-wrap">
       <div className="contact-copy">
-        <p className="eyebrow">COPENHAGEN · SRI LANKA</p>
+        <p className="eyebrow">MALMÖ· SRI LANKA</p>
         <h1>Let’s talk <em>gemstones.</em></h1>
         <p>
           Questions about a stone, sourcing, or a private collection?
